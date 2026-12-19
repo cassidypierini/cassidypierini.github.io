@@ -11,7 +11,6 @@ p{
   Font-family: 'Lora', sans-serif;
   font-size: 19px;
   line-height: 1.2;
-
 }
 img{
   width: 100%;
@@ -19,4 +18,23 @@ img{
   border-radius: 12px;
   margin: 20px auto;
   display: block;
+}
+html {
+  padding: 0;
+  background: repeating-linear-gradient(
+    90deg,
+    #0e7c9c 0 28px,
+    #e91e63 28px 56px,
+    #ff5722 56px 70px,
+    #0b1026 70px 98px
+    );
+}
+
+body {
+  background: #0b1026;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
 }
