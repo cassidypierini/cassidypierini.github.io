@@ -117,3 +117,21 @@ button {
     margin-top: 0;
   }
 }
+.contact {
+  margin-top: 150px;
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+}
+
+.about p:last-child {
+  margin-top: auto;
+}
+
+@media (max-width: 900px) {
+  .contact {
+    margin-top: 0;
+  }
+}
