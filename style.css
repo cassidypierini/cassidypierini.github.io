@@ -20,21 +20,12 @@ img{
   display: block;
 }
 html {
-  padding: 0;
-  background: repeating-linear-gradient(
-    90deg,
-    #0e7c9c 0 28px,
-    #e91e63 28px 56px,
-    #ff5722 56px 70px,
-    #0b1026 70px 98px
-    );
+  background-image: url("posterwaves2.JPG");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
 }
 
 body {
-  background: #0b1026;
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 40px 20px;
-  min-height: 100vh;
-  box-sizing: border-box;
+  background: rgba(11, 16, 38, 0.72);
 }
