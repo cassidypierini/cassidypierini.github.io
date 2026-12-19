@@ -135,3 +135,24 @@ button {
     margin-top: 0;
   }
 }
+.side {
+  padding: 16px 20px;
+}
+
+.side h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.about p {
+  font-size: 17px;
+  line-height: 1.35;
+}
+
+form label {
+  margin: 8px 0;
+}
+
+input, select, textarea {
+  padding: 8px
+}
