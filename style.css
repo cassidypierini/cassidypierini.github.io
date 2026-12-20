@@ -308,3 +308,36 @@ main {
     font-size: 14px;
     opacity: 0.8;
   }
+
+.portfolio-title {
+  position: relative;
+}
+
+.star {
+  position: absolute;
+  color: #ffd166;
+  font-size: 20px;
+  animation: flow-left 6s ease-in-out infinite;
+}
+
+.s1 { left: 12%; top: 6px; }
+.s2 { left: 20%; top: 26px; font-size: 14px; color: #ff8fab; animation-delay: 1.2s; }
+.s3 { left: 28%; top: 2px; font-size: 12px; color: #7fe7dc; animation-delay: 2.4s; }
+
+.s4 { right: 12%; top: 6px; animation-name: flow-right; }
+.s5 { right: 20%; top: 26px; font-size: 14px; color: #ff8fab; animation-name: flow-right;  animation-delay: 1.2s; }
+.s6 { right: 28%; top: 2px; font-size: 12px; color: #7fe7dc; animation-name: flow-right; animation-delay: 2.4s; }
+
+@keyframes flow-left {
+  0%, 100% { transform: translate(0, 0) rotate(0deg) scale(0.8); opacity: 0.5; }
+  25% { transform: translate(-26px, -14px) rotate(70deg) scale(1.15); opacity: 1; }
+  50% { transform: translate(-44px, 8px) rotate(160deg) scale(0.9); opacity: 0.7; }
+  75% { transform: translate(-18px, 18px) rotate(250deg) scale(1.1); opacity: 1; }
+}
+
+ @keyframes flow-right {
+  0%, 100% { transform: translate(0, 0) rotate(0deg) scale(0.8); opacity: 0.5; }
+  25% { transform: translate(26px, -14px) rotate(-70deg) scale(1.15); opacity: 1; }
+  50% { transform: translate(44px, 8px) rotate(-160deg) scale(0.9); opacity: 0.7; }
+  75% { transform: translate(18px, 18px) rotate(-250deg) scale(1.1); opacity: 1; }
+  }
