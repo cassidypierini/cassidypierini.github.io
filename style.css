@@ -233,3 +233,7 @@ input, select, textarea {
 #gallery-counter {
   font-family: 'Lora' , Georgia, serif;
 }
+
+.layout {
+  align-items: start;
+}
