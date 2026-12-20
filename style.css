@@ -281,3 +281,30 @@ input, select, textarea {
 h1 {
   color: #ffd166;
 }
+
+main {
+  grid-row: span 2;
+}
+
+.blog {
+  grid-column: 1;
+}
+  .post {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 209, 102, 0.45);
+    border-radius: 18px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+  }
+
+  .post h3 {
+    font-family: 'Dancing Script' , cursive;
+    font-size: 28px;
+    color: #ffd166;
+    margin-bottom: 4px;
+  }
+
+  .post-date {
+    font-size: 14px;
+    opacity: 0.8;
+  }
