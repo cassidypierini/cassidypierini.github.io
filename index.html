@@ -55,5 +55,50 @@
         </form>
       </aside>
     </div>
+    <script>
+      const photos = [
+        "Image-664.jpg",
+        "Image-678.jpg",
+        "Image-679.jpg",
+        "IMG_6809.jpg",
+        "IMG_6829.jpg",
+        "IMG_6855.jpg",
+        "IMG_6865.jpg",
+        "IMG_6936.jpg"
+        ];
+      let current = 0;
+      const photo = document.getElementById("gallery-photo");
+      const counter = document.getElementById("gallery-counter");
+      
+      function showPhoto() {
+        photo.src = photos[current];
+        counter.textContent = (current + 1) + " / " + photos.length;
+      }
+      
+      function nextPhoto() {
+        current = (current + 1) % photos.length;
+        showPhoto();
+
+        function prevPhoto() {
+          current = (current - 1 + photos.length) % photos.length;
+          showPhoto();
+        }
+        let timer = setInterval(nextPhoto, 4000);
+
+        function resetTimer() {
+          clearInterval(timer);
+          timer = setInterval(nextPhoto, 4000);
+        }
+
+        document.getElementById("next").addEventListener("click", function() {
+          nextPhoto();
+          resetTimer();
+        });
+
+        document.getElementById("prev").addEventListener("click", function() {
+          prevPhoto();
+          resetTimer();
+      });
+    </script>
   </body>
 </html>
