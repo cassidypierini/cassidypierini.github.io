@@ -169,11 +169,11 @@ input, select, textarea {
 }
 
 .emblem-left {
-  left: 8px;
+  left: 85px;
 }
 
 .emblem-right {
-  right: 8px;
+  right: 95px;
 }
 
 @media (max-width: 900px) {
