@@ -237,3 +237,36 @@ input, select, textarea {
 .layout {
   align-items: start;
 }
+
+@media (max-width: 900px) {
+  main {
+    order: -1;
+    grid-row: auto;
+  }
+
+  .blog {
+    grid-column: auto;
+  }
+
+  h1 {
+    font-size: 44px;
+  }
+
+  .layout {
+    padding-top: 76px;
+  }
+
+  .emblem {
+    width: 60px;
+    height: 60px;
+    top: 8px;
+  }
+
+  .emblem-left {
+    left: 8px;
+  }
+
+  .emblem-right {
+    right: 8px;
+  }
+}
