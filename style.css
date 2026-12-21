@@ -415,4 +415,17 @@ main {
     grid-column: auto;
   }
 }
-  
+
+.blog h2,
+.published h2 {
+  text-align: center;
+}
+
+.published .mag {
+  padding: 18px 28px 32px;
+}
+
+.mag p {
+  max-width: 190px;
+  margin: 0 auto;
+}
