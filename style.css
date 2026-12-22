@@ -499,16 +499,36 @@ main {
 }
 
 .site-footer {
+  position: relative;
+  margin-top: 0;
+  padding: 190px 6vw 320px;
+  text-align: left;
+}
+
+.site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
   background-image: url("footer-angel.JPEG");
   background-size: cover;
   background-position: center bottom;
-  margin-top: 0px;
-  padding: 50px 6vw 320px;
-  text-align: left;
   -webkit-mask-image: linear-gradient(to bottom, transparent, black 180px);
 mask-image: linear-gradient(to bottom, transparent, black 180px;
+  z-index: 0;
 }
 
+.footer-top, .footer-bottom {
+  position: relative;
+  z-index: 1;
+}
+
+.site-footer img.footer-favicon {
+  width: 36px;
+  height: 36px;
+  max-width: 36px;
+  border-radius: 50%;
+  margin: 0;
+}
 .footer-top {
   display: flex;
   justify-content: space-between;
