@@ -497,3 +497,56 @@ main {
   margin: 24px auto;
   text-align: center;
 }
+
+.site-footer {
+  background-image: url("footer-angel.JPEG");
+  background-size: cover;
+  background-position: center bottom;
+  margin-top: 60px;
+  padding: 50px 6vw 320px;
+  text-align: left;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.footer-name {
+  font-family: 'Dancing Script' , cursive;
+  font-size: 30px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.footer-favicon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  margin: 0;
+}
+.footer-col h4 {
+  color: white;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+.footer-col a, .footer-brand a {
+  display: block;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  margin-top: 30px;
+  padding-top: 18px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+}
