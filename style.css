@@ -512,8 +512,10 @@ main {
   background-image: url("footer-angel.JPEG");
   background-size: cover;
   background-position: center bottom;
-  -webkit-mask-image: linear-gradient(to bottom, transparent, black 80px);
-mask-image: linear-gradient(to bottom, transparent, black 80px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, black 80px), linear-gradient(to right, transparent, black 80px, black calc(100% - 80px), transparent);
+  -webkit-mask-composite: source-in;
+mask-image: linear-gradient(to bottom, transparent, black 80px), linear-gradient(to right, transparent, black 80px, black calc(100% - 80px), transparent);
+  mask-composite: intersect;
   z-index: 0;
 }
 
@@ -527,7 +529,7 @@ mask-image: linear-gradient(to bottom, transparent, black 80px);
   height: 36px;
   max-width: 36px;
   border-radius: 50%;
-  margin: 0 -60px -80px;
+  margin: 0 -20px -40px;
 }
 .footer-top {
   display: flex;
