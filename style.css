@@ -501,7 +501,7 @@ main {
 .site-footer {
   position: relative;
   margin-top: 0;
-  padding: 190px 6vw 320px;
+  padding: 50px 6vw 320px;
   text-align: left;
 }
 
@@ -512,8 +512,8 @@ main {
   background-image: url("footer-angel.JPEG");
   background-size: cover;
   background-position: center bottom;
-  -webkit-mask-image: linear-gradient(to bottom, transparent, black 180px);
-mask-image: linear-gradient(to bottom, transparent, black 180px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, black 80px);
+mask-image: linear-gradient(to bottom, transparent, black 80px;
   z-index: 0;
 }
 
