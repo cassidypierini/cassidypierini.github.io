@@ -502,9 +502,11 @@ main {
   background-image: url("footer-angel.JPEG");
   background-size: cover;
   background-position: center bottom;
-  margin-top: 60px;
+  margin-top: 0px;
   padding: 50px 6vw 320px;
   text-align: left;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, black 180px);
+mask-image: linear-gradient(to bottom, transparent, black 180px;
 }
 
 .footer-top {
@@ -550,3 +552,4 @@ main {
   font-size: 13px;
   color: rgba(255, 255, 255, 0.85);
 }
+
